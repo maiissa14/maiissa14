@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="Bannière mathématique et informatique" />
+  <img src="https://raw.githubusercontent.com/maiissa14/maiissa14/main/banner.svg?v=2" width="100%" alt="Bannière mathématique et informatique" />
 </p>
 
 À propos
