@@ -13,11 +13,11 @@ Mes projets
 
 Centres d’intérêt
 
-* Mathématiques pures et appliquées
-* Analyse et algèbre
-* Informatique et développement logiciel
-* Intelligence artificielle
-* Calcul scientifique
+Mathématiques pures et appliquées
+Analyse et algèbre
+Informatique et développement logiciel
+Intelligence artificielle
+Calcul scientifique
 
 ⸻
 
