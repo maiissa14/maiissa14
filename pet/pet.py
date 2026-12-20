@@ -18,7 +18,7 @@ import os
 import re
 import urllib.request
 
-USER = "maiissa14"       # mon pseudo GitHub
+USER = "Maïssa Oufkir"       # mon prenom nom 
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CYCLE = 6.0              # la boucle des commits, en secondes
