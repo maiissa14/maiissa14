@@ -78,16 +78,7 @@ def plur(n, mot):
 def couche(theme, st):
     serif = 'font-family="DejaVu Serif, Georgia, serif" font-style="italic"'
 
-    def bloc(cx, label, value):
-        """Une petite boîte sombre (comme le tableau) avec un libellé rose et la valeur en blanc."""
-        return (f'<rect x="{cx - 55}" y="220" width="110" height="30" rx="4" fill="#1D1D24" stroke="#A7ADB8" stroke-opacity=".6"/>'
-                f'<text x="{cx}" y="231" text-anchor="middle" {serif} font-size="7" fill="{theme["label"]}">{html.escape(label)}</text>'
-                f'<text x="{cx}" y="243" text-anchor="middle" {serif} font-size="10.5" fill="{theme["value"]}">{html.escape(value)}</text>')
-
-    out = [bloc(60, "cette semaine", plur(st["week"], "contribution")),
-           bloc(180, "aujourd'hui", plur(st["today"], "contribution")),
-           bloc(300, "série en cours", plur(st["streak"], "jour")),
-           bloc(420, "depuis un an", plur(st["year"], "contribution"))]
+    out = []
 
     # un commit tombe : opacité et chute en pourcentages de la boucle
     css = []
