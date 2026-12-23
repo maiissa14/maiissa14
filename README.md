@@ -4,8 +4,5 @@
   <a href="mailto:maissa.oufkir@etu.u-paris.fr">e-mail universitaire</a> ·
   <a href="https://www.linkedin.com/in/m-62308a447?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank">LinkedIn</a>
 </p>
-<a href="https://github.com/maiissa14">
-  <img alt="maiissa14 : une chouette devant un tableau noir, à côté d'un cerveau animé" src="https://raw.githubusercontent.com/maiissa14/maiissa14/main/pet/banniere-profil.svg" width="830">
-</a>
-
+![Maïssa — bannière de profil](pet/banniere-profil.svg)
 
